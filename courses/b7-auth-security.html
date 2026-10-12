@@ -95,20 +95,20 @@
           </marker>
         </defs>
         <rect x="40" y="60" width="150" height="120" rx="8" fill="#5C3312"/>
-        <text class="oaT" x="56" y="112">CLIENT</text><text class="oaX" x="56" y="132" fill="#DDAF7E">wants access</text>
+        <text class="oaT" x="56" y="112">CLIENT</text><text class="oaX" x="56" y="132" style="fill:#DDAF7E">wants access</text>
         <rect x="365" y="40" width="150" height="70" rx="8" fill="#C08048"/>
-        <text class="oaT" x="381" y="72">RESOURCE SVR</text><text class="oaX" x="381" y="92" fill="#1E242D">Daybreak /mcp</text>
+        <text class="oaT" x="381" y="72">RESOURCE SVR</text><text class="oaX" x="381" y="92" style="fill:#1E242D">Daybreak /mcp</text>
         <rect x="365" y="150" width="150" height="70" rx="8" fill="#0E7C6B"/>
-        <text class="oaT" x="381" y="182">AUTH SERVER</text><text class="oaX" x="381" y="202" fill="#E3F4F0">issues tokens</text>
+        <text class="oaT" x="381" y="182">AUTH SERVER</text><text class="oaX" x="381" y="202" style="fill:#E3F4F0">issues tokens</text>
         <path class="oaWire" d="M190,80 L361,70"/>
-        <text class="oaX" x="196" y="46">1 · GET protected resource metadata (RFC 9728)</text>
+        <text class="oaX" x="196" y="30">1 · GET protected resource metadata (RFC 9728)</text>
         <path class="oaWire" d="M361,92 L196,100"/>
         <text class="oaX" x="196" y="118">2 · here is my auth server →</text>
-        <path class="oaWire" d="M190,140 L361,175"/>
-        <text class="oaX" x="196" y="150">3 · dynamic client registration</text>
-        <path class="oaWire" d="M190,160 L361,195"/>
-        <text class="oaX" x="196" y="172">4 · authorize + PKCE → access token</text>
-        <path class="oaWire" d="M361,150 C280,130 280,110 361,95"/>
+        <path class="oaWire" d="M190,146 L361,158"/>
+        <text class="oaX" x="196" y="138">3 · dynamic client registration</text>
+        <path class="oaWire" d="M190,172 L361,184"/>
+        <text class="oaX" x="196" y="198">4 · authorize + PKCE → token</text>
+        <path class="oaWire" d="M440,150 L440,114"/>
         <text class="oaX" x="540" y="120">5 · every /mcp request:</text>
         <text class="oaX" x="540" y="138">Authorization: Bearer &lt;token&gt;</text>
         <rect x="40" y="256" width="14" height="14" rx="3" fill="#0E7C6B"/>
