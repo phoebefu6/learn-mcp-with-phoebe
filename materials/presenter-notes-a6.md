@@ -49,7 +49,7 @@
 
 ## Three likely questions + answers
 
-**Q: "If it changes twice a year, isn't choosing on MCP risky?"**
+**Q: "If it changes twice a year, isn't building on MCP risky?"**
 A: The opposite - the cadence is published and the governance is neutral (Linux Foundation, OpenAI and Block co-founding). You are reading a roadmap, not waiting for a vendor's surprise. And what we tell you to fund - server skills and governance - pays off under every revision. The moving parts are exactly the ones we tell you to wait and watch on.
 
 **Q: "Should we be building on MCP Apps now? It sounds like the exciting part."**
